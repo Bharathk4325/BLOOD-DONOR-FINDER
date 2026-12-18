@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blood Donor Finder - Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "outline": "#8f706c",
+              "tertiary": "#00487d",
+              "on-surface": "#271816",
+              "inverse-on-surface": "#ffedea",
+              "inverse-surface": "#3e2c2a",
+              "primary-fixed": "#ffdad6",
+              "surface-variant": "#f9dcd8",
+              "secondary": "#5d5f5f",
+              "surface-container-high": "#ffe2de",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#c6c6c7",
+              "background": "#fff8f7",
+              "on-error-container": "#93000a",
+              "on-secondary-container": "#616363",
+              "error-container": "#ffdad6",
+              "primary-container": "#b71c1c",
+              "tertiary-container": "#0060a4",
+              "on-background": "#271816",
+              "surface": "#fff8f7",
+              "outline-variant": "#e4beb9",
+              "on-primary-fixed": "#410002",
+              "surface-tint": "#b91d1d",
+              "tertiary-fixed-dim": "#a0caff",
+              "secondary-container": "#dfe0e0",
+              "on-primary": "#ffffff",
+              "on-tertiary-container": "#bed9ff",
+              "surface-dim": "#f0d4d0",
+              "surface-container-lowest": "#ffffff",
+              "on-surface-variant": "#5b403d",
+              "surface-container-highest": "#f9dcd8",
+              "on-primary-fixed-variant": "#93000b",
+              "on-tertiary-fixed-variant": "#00497e",
+              "on-secondary-fixed": "#1a1c1c",
+              "surface-bright": "#fff8f7",
+              "on-primary-container": "#ffcac4",
+              "inverse-primary": "#ffb4ab",
+              "error": "#ba1a1a",
+              "primary-fixed-dim": "#ffb4ab",
+              "surface-container": "#ffe9e6",
+              "on-tertiary": "#ffffff",
+              "surface-container-low": "#fff0ee",
+              "on-secondary-fixed-variant": "#454747",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#d2e4ff",
+              "primary": "#91000a",
+              "on-tertiary-fixed": "#001c37",
+              "secondary-fixed": "#e2e2e2"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "gutter": "1.5rem",
+              "space-sm": "0.5rem",
+              "space-md": "1rem",
+              "margin": "2rem",
+              "space-xs": "0.25rem",
+              "space-xl": "2.5rem",
+              "space-lg": "1.5rem"
+            },
+            "fontFamily": {
+              "label-md": ["Inter"],
+              "headline-lg": ["Inter"],
+              "body-lg": ["Inter"],
+              "label-lg": ["Inter"],
+              "display-lg": ["Inter"],
+              "headline-md": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-sm": ["Inter"],
+              "body-md": ["Inter"]
+            },
+            "fontSize": {
+              "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+              "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+              "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+              "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+              "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+              "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+              "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+              "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-full flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface shadow-sm sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 md:px-12 max-w-7xl mx-auto py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary">Blood Donor Finder</span>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary pb-1 font-label-md" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface font-label-md" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface font-label-md" href="#">Find Donors</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface font-label-md" href="#">Blood Request</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface font-label-md" href="#">Login</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface font-label-md" href="#">Register</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary-container text-on-primary px-4 py-2 rounded-lg font-label-lg flex items-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">emergency</span>
+            Emergency Hotline
+          </button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-20 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-label-sm w-max">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+            Save lives in your community today
+          </div>
+<h1 class="text-display-lg font-display-lg text-on-surface">Your One Donation Can Save Three Lives.</h1>
+<p class="text-body-lg text-secondary">Connecting voluntary blood donors with recipients instantly through a secure, responsive, and community-driven healthcare platform.</p>
+<div class="flex flex-wrap gap-4 pt-2">
+<a class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-lg shadow-sm hover:opacity-90 transition-all text-center" href="#">Find Blood Donors</a>
+<a class="bg-surface-container-high text-on-surface px-6 py-3 rounded-lg font-label-lg hover:bg-surface-variant transition-all text-center" href="#">Become a Donor</a>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-error rounded-xl blur opacity-20"></div>
+<div class="relative bg-surface rounded-xl p-4 shadow-sm border border-outline-variant overflow-hidden">
+<img class="w-full h-80 object-cover rounded-lg" data-alt="A compassionate medical volunteer holding a donation kit in a bright, modern clinic filled with soft natural light. The background displays clean white walls and subtle medical red accents, creating an atmosphere of safety, care, and professional excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEedUNKvU64cmzRJF6vxu5qF4QxH4J4c3fDsLLXlXCe6VnBH2b3H3xyqYZdOH3N_fefJ1DXUFb4KSU9JwJngt0tIRdXafoFvLwY9B8yXKwrNwtsAevr0BsIEeUXSmJAHO9K8YIXC5Jhn7ot_r2KG8ZNRxuA1eoOMQKbLbli-vu-yLrz32YEPcK--qbHMpzR9z0y7rO-jV8xk42jvh9_YIOoAfXbblHrnQBifDiFLYF"/>
+</div>
+</div>
+</section>
+<!-- Available Blood Groups Grid -->
+<section class="bg-surface-container-low py-16 border-y border-outline-variant">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-3">Available Blood Groups</h2>
+<p class="text-body-md text-secondary">Select your required blood type to instantly check active donor availability and quick-match requests.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4">
+<!-- Blood Group Card -->
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">A+</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">A-</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">B+</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">B-</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">AB+</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">AB-</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">O+</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-outline-variant text-center hover:border-primary transition-all cursor-pointer group shadow-sm">
+<span class="text-headline-md font-headline-md text-primary block mb-2 group-hover:scale-105 transition-transform">O-</span>
+<span class="text-label-sm text-secondary block">Quick Search</span>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-20">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-3">How It Works</h2>
+<p class="text-body-md text-secondary">A simple, transparent process designed to connect donors and patients in critical moments without friction.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="bg-surface p-8 rounded-xl border border-outline-variant flex flex-col gap-4 relative shadow-sm">
+<div class="w-12 h-12 bg-primary-container text-on-primary rounded-xl flex items-center justify-center font-headline-md">1</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Register</h3>
+<p class="text-body-md text-secondary">Sign up in minutes with your blood group, contact info, and medical eligibility details.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant flex flex-col gap-4 relative shadow-sm">
+<div class="w-12 h-12 bg-primary-container text-on-primary rounded-xl flex items-center justify-center font-headline-md">2</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Search</h3>
+<p class="text-body-md text-secondary">Filter our secure database by location, hospital, and exact blood type matching your need.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant flex flex-col gap-4 relative shadow-sm">
+<div class="w-12 h-12 bg-primary-container text-on-primary rounded-xl flex items-center justify-center font-headline-md">3</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Request</h3>
+<p class="text-body-md text-secondary">Submit emergency or scheduled blood requirements to instantly notify nearby verified donors.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant flex flex-col gap-4 relative shadow-sm">
+<div class="w-12 h-12 bg-primary-container text-on-primary rounded-xl flex items-center justify-center font-headline-md">4</div>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Save Lives</h3>
+<p class="text-body-md text-secondary">Coordinate donation appointments directly and help restore health within your community.</p>
+</div>
+</div>
+</section>
+<!-- Why Donate Blood Section -->
+<section class="bg-surface-container py-20">
+<div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-6">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Why Donate Blood?</h2>
+<p class="text-body-lg text-secondary">Regular blood donation benefits not only the recipients in critical surgical or trauma care but also supports cardiovascular health for the donor.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+<div>
+<h4 class="font-headline-sm text-on-surface mb-1">Health Check</h4>
+<p class="text-body-md text-secondary">Free mini-physical before every donation.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">group</span>
+<div>
+<h4 class="font-headline-sm text-on-surface mb-1">Community Care</h4>
+<p class="text-body-md text-secondary">Support local hospitals and emergency networks.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="bg-surface rounded-xl p-4 shadow-sm border border-outline-variant overflow-hidden">
+<img class="w-full h-80 object-cover rounded-lg" data-alt="A serene modern hospital consultation room featuring warm lighting, contemporary medical equipment, and a comfortable donor chair. The color palette emphasizes clean whites and calming red tones, symbolizing professional healthcare and empathy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9Qc1j6fhK3PkkvQcSexQksqcFtUClWId1HC1Uz7OmojfjdLsD5ffs4jbFKccHOkrjvHf-5P2C0GAdOfMpRZTRo3H80YLgg-kbwjNbhbSFtILjDnpzGrIqsnDNZ4tCPvUUywRd6WVAqS6bakcZO0zui1danZxZh8e_JogRGD_46nktVcbtMYYcymd710FoJ_BLL4ZqoFLvplwdZoPDurR2gbURTTq7WDriwew2vr7P"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Emergency Request Banner -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-16">
+<div class="bg-primary-container text-on-primary rounded-xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+<div class="flex flex-col gap-2 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 text-primary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">error</span>
+<span class="text-label-lg font-label-lg">URGENT REQUIREMENT</span>
+</div>
+<h3 class="text-headline-lg font-headline-lg text-white">Critical Shortage of O- Negative Blood</h3>
+<p class="text-body-md text-primary-fixed">Hospitals in your region urgently require O- donors for emergency surgeries. Step forward today.</p>
+</div>
+<button class="bg-white text-primary px-8 py-4 rounded-lg font-label-lg hover:bg-surface-variant transition-all whitespace-nowrap shadow-sm">Request / Donate Now</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface border-t border-outline-variant mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-6 md:px-12 max-w-7xl mx-auto py-8 gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary">Blood Donor Finder</span>
+</div>
+<div class="flex flex-wrap justify-center gap-6 text-on-surface-variant dark:text-surface-variant text-body-md">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Medical Disclaimer</a>
+<a class="hover:text-primary transition-colors" href="#">Contact Support</a>
+</div>
+<div class="text-body-md text-on-surface-variant dark:text-surface-variant text-center md:text-right">
+          © 2023 Blood Donor Finder. All rights reserved.
+        </div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Blood Donor Finder",
+  "description": "Connect voluntary blood donors with patients and hospitals through instant blood group matching, urgent blood requests, and donor coordination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
